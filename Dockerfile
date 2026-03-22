@@ -14,7 +14,7 @@ RUN apt-get update && apt-get install -y \
 
 # Download Ant Media Server Community Edition
 # Replace the URL with the latest community version from antmedia.io
-RUN wget https://github.com/ant-media/Ant-Media-Server/releases/download/ams-v2.9.0/ant-media-server-community-2.9.0-20240417_1535.zip \
+RUN wget https://github.com/ant-media/Ant-Media-Server/releases/download/ams-v2.17.1/ant-media-server-community-2.17.1.zip \
     && unzip ant-media-server-community-*.zip -d /usr/local/ \
     && mv /usr/local/ant-media-server-* /usr/local/ant-media-server \
     && rm ant-media-server-community-*.zip
